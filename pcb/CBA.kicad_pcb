@@ -257,6 +257,32 @@
 				)
 			)
 		)
+		(property "HTL" "100459"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e3d1a65e-4506-4a4d-b0f2-22f0ac72e179")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa0f1d90-9ab9-471b-88c5-3ca1193dcbf0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/76576ae5-e80c-4adf-811a-e3c2aa3ddc9d")
 		(sheetname "/")
@@ -466,6 +492,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "110d2e10-613c-421c-b535-58f55f403662")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HTL" "103512"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "466ca469-ae29-4de3-8ef3-3720d61b9fb6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "251505ea-5d78-43c3-87a4-2d79cf46871e")
 			(effects
 				(font
 					(size 1 1)
@@ -863,6 +915,32 @@
 				)
 			)
 		)
+		(property "HTL" "102961"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "283bb778-e5c7-4bee-96b3-88a44133fa7d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "72eff9f5-0cd4-4b21-bfc1-d878dce3db5d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/f8aac081-2c33-42c1-a307-c153b6b01e32")
 		(sheetname "/")
@@ -1034,6 +1112,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4f5d6912-a7c4-415c-b116-f60646481ca7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HTL" "100458"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "345c4177-8b55-493f-abf9-a129044025f4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6bdc8358-a0d1-4687-b297-6beef71f2c13")
 			(effects
 				(font
 					(size 1 1)
@@ -1250,6 +1354,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f3f031a0-f4da-48b0-a857-5bf4c62f4d0a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HTL" "103253"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0b14ceb-f721-4792-9633-f1eec76a3c10")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "21888326-5bf9-4d81-b167-eb7f7c2440a3")
 			(effects
 				(font
 					(size 1 1)
@@ -1541,6 +1671,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d8e2175a-0f3d-4a4d-8364-4640d29d36d4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HTL" "100206"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c58f303-2745-4b19-be89-46f2dc957a94")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b84d362c-6257-420f-ac96-711148c05b2e")
 			(effects
 				(font
 					(size 1 1)
@@ -1852,6 +2008,32 @@
 				)
 			)
 		)
+		(property "HTL" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "930f89e8-a76f-4e23-9293-85a3cbffd397")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" "2946-2060-453/998-404CT-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b0629c86-0354-4f37-bea5-2f23cba2429c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/81567aed-14cc-489e-b0bb-8625b6cb65c4")
 		(sheetname "/")
@@ -2050,7 +2232,7 @@
 			(pinfunction "Pin_1")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
-			(uuid "7553f7fa-794c-4877-90af-3e8cf69bcd3c")
+			(uuid "2c25b07a-c197-4e03-9268-25a0a9fe180b")
 		)
 		(pad "2" smd rect
 			(at -4 0)
@@ -2070,7 +2252,7 @@
 			(pinfunction "Pin_2")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
-			(uuid "577f37fd-01a7-43e8-be58-ad1d7c59a5e7")
+			(uuid "6750d0f7-cd0b-401d-ba83-3bd0f4d85425")
 		)
 		(pad "3" smd rect
 			(at -4 4)
@@ -2090,7 +2272,7 @@
 			(pinfunction "Pin_3")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
-			(uuid "b1075c59-9f50-4f1a-bdbe-2588fa59c613")
+			(uuid "0ca5a553-7600-4ef5-a327-92a8291816b0")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/lib/WAGO_2060-453_998-404.step"
@@ -2174,6 +2356,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bd83ea09-789f-45f6-88d3-b1d261660184")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HTL" "102966"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "169b73f6-b1e0-449f-a19a-a6268c4f2851")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e9964ad8-81ea-4334-baca-60bdfa9e870d")
 			(effects
 				(font
 					(size 1 1)
@@ -2340,6 +2548,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fbae8029-2acf-4d72-9c2a-f53b3056ece8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HTL" "101614"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c2e10780-66c4-4fd7-8079-92c2efe0d051")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1218f0f9-79f8-48ac-8146-b9960434ded0")
 			(effects
 				(font
 					(size 1 1)
@@ -2549,7 +2783,7 @@
 			(net 2 "GND")
 			(pinfunction "A")
 			(pintype "passive")
-			(uuid "2f8fdd72-4436-42f6-b82c-ef4bf4b164c7")
+			(uuid "d2bc9d6a-38af-4880-b935-55db9629e495")
 		)
 		(pad "2" smd rect
 			(at -3.98 2.25)
@@ -2567,7 +2801,7 @@
 			(net 10 "/PA7")
 			(pinfunction "B")
 			(pintype "passive")
-			(uuid "18af2a20-843b-4f10-a7db-70d50619daec")
+			(uuid "e7aeac0c-83ac-43c2-8e46-c8f99b07b241")
 		)
 		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_SPST_PTS645.wrl"
@@ -2632,6 +2866,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e69860b-72d4-4be7-a454-27132ee192bc")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -2757,6 +3004,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1e1a746c-b2ee-4bce-af0e-c4adff9f0ed1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HTL" "103421"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "35e33a0a-51fc-4473-9bb2-32d161fbf898")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5606fed-1785-41b2-8e1e-fe2c2dd7aae6")
 			(effects
 				(font
 					(size 1 1)
@@ -2962,7 +3235,7 @@
 			(pinfunction "Pin_1")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
-			(uuid "b3a173ff-79fe-4358-b3af-87dcac6ed740")
+			(uuid "12430e88-8580-4aa4-ad6b-18a39beeb1e9")
 		)
 		(pad "2" smd rect
 			(at -4.625 2 180)
@@ -2982,7 +3255,7 @@
 			(pinfunction "Pin_2")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
-			(uuid "ffe61055-1c05-4a89-9450-440fdb70aba4")
+			(uuid "d8ca0e80-037c-4c43-af69-333e1c9e4bdc")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/lib/WAGO_2060-452_998-404.step"
@@ -3066,6 +3339,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "16a40032-5184-4442-bfd1-42c38eeac1d5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HTL" "100206"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc3bcb40-f570-4be2-86b8-eee15690bec2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89d2457e-7363-4220-af34-7182fb6e1b98")
 			(effects
 				(font
 					(size 1 1)
@@ -3378,6 +3677,32 @@
 				)
 			)
 		)
+		(property "HTL" "100206"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a06c8f4c-8140-40dc-9ea7-0ee7bd399370")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "118f969d-25cf-4dcd-9c05-ea45626e72cb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/8ac9ed98-3674-4700-ad18-17ce1c48d1d0")
 		(sheetname "/")
@@ -3683,6 +4008,32 @@
 				)
 			)
 		)
+		(property "HTL" "102961"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5aa9a3ad-c45a-49d7-b6e2-c40daf0d801f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de5d2eba-e46b-4434-8a43-374a88c83f69")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/fe600c42-e8b4-4c69-81d8-d3f26ccd7c6a")
 		(sheetname "/")
@@ -3854,6 +4205,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "67be504b-21e0-48ee-b4d4-0f06df563ead")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HTL" "100457"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a9d7cb8b-0fd7-4c32-86f9-0e977b514f6f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11bf598d-5453-4c68-912f-8a86ac24c1bd")
 			(effects
 				(font
 					(size 1 1)
@@ -4077,6 +4454,32 @@
 				)
 			)
 		)
+		(property "HTL" "100131"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8c3b9a82-47c0-4a6e-adb6-dba69851611d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e10b653-8c7d-45f9-bb50-45ff03ad60a4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/2ccb1b08-570d-4861-9df0-3be4d37b5d19")
 		(sheetname "/")
@@ -4235,6 +4638,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3a7350e4-5c7e-4f0c-bc4a-65961de64380")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HTL" "103421"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7391263-60f6-479a-8aaf-e6a903e8ead1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "52d09cf6-612b-4c87-a45a-b178f2d181dd")
 			(effects
 				(font
 					(size 1 1)
@@ -4440,7 +4869,7 @@
 			(pinfunction "Pin_1")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
-			(uuid "485018a9-1ec1-411f-86ea-b5a63a517681")
+			(uuid "51a00992-a61b-450c-961d-768b2c53a13d")
 		)
 		(pad "2" smd rect
 			(at -4.625 2 180)
@@ -4460,7 +4889,7 @@
 			(pinfunction "Pin_2")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
-			(uuid "2ef2a39a-3a03-4b63-966a-eef163f66ea6")
+			(uuid "9bfb156b-2af3-4b23-9b8d-fcd21eec9cac")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/lib/WAGO_2060-452_998-404.step"
@@ -4557,6 +4986,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ed5639d5-78bc-460f-8071-4cdf43fd6e31")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HTL" "100459"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "afea6ea3-36e2-4207-934f-841839718900")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cab52cd0-142d-48ea-b9a5-2ab58cb81034")
 			(effects
 				(font
 					(size 1 1)
@@ -4780,6 +5235,32 @@
 				)
 			)
 		)
+		(property "HTL" "102961"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2a0a9169-8ce1-4d08-8ea3-ff3b07cc256b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d9f1d134-39bb-46db-9386-e9a333642351")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/c50bf51d-5e69-4dc6-81bc-86b192dfca39")
 		(sheetname "/")
@@ -4938,6 +5419,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "33f49e96-3b71-4dc7-9e25-78534cc570f1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HTL" "102961"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fe892bb9-cd6b-40de-a311-9b7b1a0a1a5a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25299ca4-46e7-41d9-a684-bad369dc19ad")
 			(effects
 				(font
 					(size 1 1)
@@ -5116,6 +5623,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "76b154f0-e158-40eb-a78c-fd86ebe625d1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HTL" "100458"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "31b85bf4-3e44-4bc2-9e2f-e3a93588ca9d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "972a1bf0-ade2-4b43-85f0-9924aedf9e58")
 			(effects
 				(font
 					(size 1 1)
@@ -5339,6 +5872,32 @@
 				)
 			)
 		)
+		(property "HTL" "100128"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e5af8fd-0c49-4d22-9070-e7f3e9611a99")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b899961b-a6e3-4ff3-9ffc-7c9384487bb9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/cf388ce0-3a2d-4837-9bbd-657d55223772")
 		(sheetname "/")
@@ -5497,6 +6056,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "901d7fe4-56b3-4aed-a920-d3599549db40")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "HTL" "103512"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "705f975f-6523-483c-9bd4-96b12f983150")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5fb3dc24-2c3c-408e-802a-12cfe4a5c62f")
 			(effects
 				(font
 					(size 1 1)
@@ -5894,6 +6479,32 @@
 				)
 			)
 		)
+		(property "HTL" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d7d9d6db-2d12-4fa3-b3ed-eb25bd9b65a9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey" "2057-RS1-03-G-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea317ed2-bc61-460a-8576-63f4cf3dc414")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/3981ccd0-279b-4ca9-87ce-f9827dd06d79")
 		(sheetname "/")
@@ -6178,6 +6789,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "bc8d5b34-660d-4b06-be0f-ec6b6a9a63b6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HTL" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "313295ef-6da0-497d-a199-10945cd65a60")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" "MCP4725A0T-E/CHCT-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "619e583b-6d0b-4a00-8957-bcb71590ab3d")
 			(effects
 				(font
 					(size 1 1)
@@ -6560,6 +7199,34 @@
 				(justify mirror)
 			)
 		)
+		(property "HTL" "100128"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c455c5ce-4f74-4ceb-80e4-ee6f0e8b394e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3cdf82ee-da2f-42d5-a721-75d51ebc36c4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/ac949342-2ed7-4ab8-9271-9f542943baa0")
 		(sheetname "/")
@@ -6730,6 +7397,34 @@
 				(justify mirror)
 			)
 		)
+		(property "HTL" "100128"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f4eee7e5-d77a-477f-bcc0-2f60ab9d9016")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cf8849a6-b74e-4775-9c18-fa2b51b124b1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/7a3722e5-c093-424f-8b09-fad9aca82eba")
 		(sheetname "/")
@@ -6892,6 +7587,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "e9456f90-1f15-449a-a40b-8092986145c0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HTL" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0e06b580-1742-48ce-bc41-46570036289b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" "MMBFJ113CT-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ffd68a5e-5041-45d6-93ba-4f039c2a9155")
 			(effects
 				(font
 					(size 1 1)
@@ -7294,6 +8017,34 @@
 				(justify mirror)
 			)
 		)
+		(property "HTL" "100128"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "07077b94-49d5-46c1-a629-6de3449f4a4b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "74d4a37e-b02a-4081-a923-db846102bfb2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/dbb9bd12-2891-4b86-b478-5d64ab90b973")
 		(sheetname "/")
@@ -7456,6 +8207,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "d571019b-4c3e-4425-a3ff-2a0d84c91230")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HTL" "100206"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "08b01834-19db-40e0-a0c8-204514863c5d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "97ba879c-7acd-4b7a-907a-b18563a33907")
 			(effects
 				(font
 					(size 1 1)
@@ -7774,6 +8553,34 @@
 				(justify mirror)
 			)
 		)
+		(property "HTL" "102967"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "72b8a20b-0468-491a-9080-b3fa522288bb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "333bbd4c-4824-49b2-a8e3-6b22e262d8e2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/a1996e75-7844-4ed0-9e00-95f5ab186056")
 		(sheetname "/")
@@ -7944,6 +8751,34 @@
 				(justify mirror)
 			)
 		)
+		(property "HTL" "102966"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ace4b17d-6d14-4595-9b26-41b9d68e64a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4ebd94c1-22ba-42d0-8d0b-a12c29a63cdc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/6dfb342b-5114-4853-99da-b90c138a5f9c")
 		(sheetname "/")
@@ -8106,6 +8941,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "e6f98133-b40c-4e43-9cda-1e114c6fe8c3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HTL" "100206"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6acbc555-1f3b-44f0-810c-4be5a0287f57")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ded039e7-6627-491f-9d37-2276004d85a3")
 			(effects
 				(font
 					(size 1 1)
@@ -8424,6 +9287,34 @@
 				(justify mirror)
 			)
 		)
+		(property "HTL" "102966"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b20dadc5-d780-4ae2-9853-d15245467e79")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9b3534a3-c995-4be1-b954-33353f1e290f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/b472297e-7d8a-4574-b58f-6f8ae2ae386d")
 		(sheetname "/")
@@ -8586,6 +9477,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "3da9b99b-5fb8-489c-a0ab-53657506b140")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HTL" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c4801ce6-2490-44e7-a2eb-fc8d2203b0b8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" "MCP3425A0T-E/CHCT-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6c0bf1a9-01d4-4151-94fb-70830ea74a47")
 			(effects
 				(font
 					(size 1 1)
@@ -8968,6 +9887,34 @@
 				(justify mirror)
 			)
 		)
+		(property "HTL" "102938"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "28d829c7-b4ac-4253-b09d-9db832abe6d0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "99a99551-a810-4b74-8769-fc1709d79bd4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/692647d4-ad90-4a30-b6dc-19517642a939")
 		(sheetname "/")
@@ -9130,6 +10077,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "79a88930-94e7-4d96-b210-ef1c73a28d9e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HTL" "100128"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ab1ff508-8cc2-4fbd-a722-1dd00b942a0e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6377a335-e455-44e9-9bd1-155100868f75")
 			(effects
 				(font
 					(size 1 1)
@@ -9306,6 +10281,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "18eb3be2-2dff-45aa-9b44-872587680cd0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4c589542-fbf0-4978-8194-781c8348dfd8")
 			(effects
 				(font
 					(size 1 1)
@@ -9787,6 +10776,34 @@
 				(justify mirror)
 			)
 		)
+		(property "HTL" "100206"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "be83322a-b2ef-4cb3-abe9-4180f24347f6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "166e0183-a83b-45bc-911e-ee905d1f102d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/0de3caf7-01cd-4fb3-b006-da2878a9b8f6")
 		(sheetname "/")
@@ -10097,6 +11114,34 @@
 				(justify mirror)
 			)
 		)
+		(property "HTL" "102940"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2668929c-e2ca-40c3-a52c-999168c4932b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6d8c2ccf-5708-4f1e-9ac0-f92425abaab5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/017cf152-ba11-41e3-8e14-7d677fecf0a8")
 		(sheetname "/")
@@ -10259,6 +11304,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "379c7e3b-088f-4248-a264-fd246bd799d8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HTL" "102967"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fa1d2e9a-f498-44cc-8615-bbd11aed7b60")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9546b901-3d30-410b-9392-86659af64276")
 			(effects
 				(font
 					(size 1 1)
@@ -10437,6 +11510,34 @@
 				(justify mirror)
 			)
 		)
+		(property "HTL" "102938"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "68b75012-21fe-4a9e-b64e-1f6e96bce2a9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "43b29878-c911-4a2f-a885-ea6506525b7b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/ccd026a7-5351-4bb8-80cf-8f2b09794eb4")
 		(sheetname "/")
@@ -10607,6 +11708,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "4003fb92-eee0-48de-9365-d673e0c4bfcb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "eb237c16-2263-4517-8ef6-6e055f2a863c")
 			(effects
 				(font
 					(size 1 1)
@@ -11222,6 +12337,20 @@
 				(justify mirror)
 			)
 		)
+		(property "DigiKey" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ebae3818-0da3-4039-9176-a9a303b7dfc3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "Fiducial*")
 		(path "/d0f144de-0523-4785-bf1f-9516688719ca")
 		(sheetname "/")
@@ -11412,6 +12541,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "8e2a8934-b851-44ff-ad84-2364061c4bf0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HTL" "100206"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d275f54a-f36c-4369-a233-01b071af6b00")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9059938a-e9c3-4917-a57b-e9e1c7830cec")
 			(effects
 				(font
 					(size 1 1)
@@ -11730,6 +12887,34 @@
 				(justify mirror)
 			)
 		)
+		(property "HTL" "102940"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "15ef5274-c9f9-4279-8e65-8b548ac3410a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fd3b5ec6-481c-4c3c-b03f-2e96d11389ef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/38dee872-28c5-46f6-9435-c78e98521d12")
 		(sheetname "/")
@@ -11894,6 +13079,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "4911b4d8-0447-409b-9c64-6c660873beb5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HTL" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5c5c1386-363c-4c01-92b2-3298c1f60e91")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" "2057-RS1-03-G-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0c180b8d-ed10-4dff-b389-7561f94192cf")
 			(effects
 				(font
 					(size 1 1)
@@ -12187,6 +13400,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "0940a7d5-b0cc-4d41-9511-82fc14d873da")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HTL" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "dac07db3-841c-4681-8be1-63f5b1bd2c49")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" "MCP6001T-I/OTCT-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "de87f9f1-5410-4e75-baf6-d90222db6f5c")
 			(effects
 				(font
 					(size 1 1)
@@ -12610,6 +13851,34 @@
 				(justify mirror)
 			)
 		)
+		(property "HTL" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d2b4d6f5-8941-4183-8ca4-e2bd39707d47")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" "2057-RS1-03-G-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9c48ba2a-3228-4864-bb74-60c4c9ac0218")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/34b176ef-67c0-4636-a738-c012364ad783")
 		(sheetname "/")
@@ -12903,6 +14172,34 @@
 				(justify mirror)
 			)
 		)
+		(property "HTL" "102938"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8e0b3034-e5f5-4c31-8a25-e04bf17017a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fe11dfc5-7b66-43d7-bd3a-0e0752a0dc2d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/2dbce6ef-d361-40a5-a20d-f4a9d5cd576f")
 		(sheetname "/")
@@ -13073,6 +14370,34 @@
 				(justify mirror)
 			)
 		)
+		(property "HTL" "103422"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "43f44bb0-591d-4e1f-bed5-c946920a014f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "01ffca68-13b7-46c8-a022-6f1bef3cc8c7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/362e642c-84e3-45f1-a7ea-7a3f44d4e2d9")
 		(sheetname "/")
@@ -13235,6 +14560,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "ca281ff1-7795-470e-88f5-522cd5d28909")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HTL" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1d0bfa1b-d6d8-4215-88c6-b03ccf34040a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" "MMBFJ113CT-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "711068c3-cf43-4d6d-b08c-db759f5b11e9")
 			(effects
 				(font
 					(size 1 1)
@@ -13639,6 +14992,34 @@
 				(justify mirror)
 			)
 		)
+		(property "HTL" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3a9caaae-9365-4413-ac73-11f4fb77bb7d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" "2057-RS1-02-G-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bccb4fdd-78ec-4690-8c3d-92418ef2aa5c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/1010d7d2-49ce-4f07-b538-e80e8c0bebeb")
 		(sheetname "/")
@@ -13913,6 +15294,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "e3690f12-0025-4056-9189-1287ef590ce6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HTL" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1ce83ecf-51f8-434c-a42a-8a227350c9ab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" "MMBFJ113CT-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "06ad0a9c-562e-43fa-aec0-8ce8dc0dd2da")
 			(effects
 				(font
 					(size 1 1)
@@ -14315,6 +15724,34 @@
 				(justify mirror)
 			)
 		)
+		(property "HTL" "100206"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3ec6cb0d-49c9-4790-b74e-09eec435962d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "954e2fe1-dfc2-417e-a02c-19a8ccf0ccaa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/cf6626f0-9d8c-4784-8293-5bf7956dcfcf")
 		(sheetname "/")
@@ -14625,6 +16062,34 @@
 				(justify mirror)
 			)
 		)
+		(property "HTL" "102959"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5ae1c8ad-8db1-416b-b458-3934bb37fb5e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "14189f30-e020-4ff1-aaef-c194e546663b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/dd5f48f8-a2a4-4fc1-92ca-37aaad1bb190")
 		(sheetname "/")
@@ -14787,6 +16252,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "108c1c6a-2314-44f0-a48e-cf1652c0eaf9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HTL" "102967"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "896c0a7c-9957-4fbb-8480-65829d2ac187")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "637c9465-71cb-4212-ba9c-772abc8dee64")
 			(effects
 				(font
 					(size 1 1)
@@ -14965,6 +16458,34 @@
 				(justify mirror)
 			)
 		)
+		(property "HTL" "100128"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3e3121f6-c65f-4e18-aeab-c8430be9851a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "722955cb-168c-47aa-80a8-d1b53b253bcc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/0a6b7070-84ac-472f-8692-4f5c21d9c17a")
 		(sheetname "/")
@@ -15127,6 +16648,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "63f878c1-8408-4bd9-af6a-016cef93742c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HTL" "102951"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "36a7905e-d969-4359-90ce-3cab3fcf7aa8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fd7ba4b1-dfc6-4746-b717-600eea88b1ac")
 			(effects
 				(font
 					(size 1 1)
@@ -15299,6 +16848,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "f9c12e63-697b-4ee2-a834-a9f2b99f4c2f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HTL" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "51ca8faf-77b8-4ea0-9ba7-112851ad3788")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" "2057-RS1-03-G-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "719d31e4-97a7-4aba-85e2-0bcd66b3cb54")
 			(effects
 				(font
 					(size 1 1)
@@ -15602,6 +17179,34 @@
 				(justify mirror)
 			)
 		)
+		(property "HTL" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "49071e5c-e2d5-4a07-8708-e8a188187003")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" "2057-RS1-02-G-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a10dd0ef-f411-42b1-ab39-59f9f2d468c2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/f9320893-4916-4a1a-aaa7-6946a16a9c66")
 		(sheetname "/")
@@ -15884,6 +17489,34 @@
 				(justify mirror)
 			)
 		)
+		(property "HTL" "102940"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "60d0b03f-8f11-4fd7-9d23-4073a98719b2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4cb25cf9-2048-48d4-8de8-2ec74e4634c3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/4aeddd2d-d274-4a75-ad31-15cbb14f67b4")
 		(sheetname "/")
@@ -16054,6 +17687,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "24fec059-0956-4b44-9d11-bdc519323cb2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9fea3529-6b98-4397-9de9-743e989fed2e")
 			(effects
 				(font
 					(size 1 1)
@@ -16335,6 +17982,34 @@
 				(justify mirror)
 			)
 		)
+		(property "HTL" "102961"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8063e82b-ec49-464c-973a-43c1ba460784")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "813cb8d6-fee9-4cf2-be15-824719d5bbdb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/26d57cac-fecc-443f-9e1b-b5d3e35e6bb2")
 		(sheetname "/")
@@ -16497,6 +18172,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "548253d3-9678-4504-a244-3da58fdd9209")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HTL" "102961"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "410bdddf-3d9c-40ee-8a25-10fca65599b5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cb2e5a03-aefe-48e9-aee6-14aa6cce70c7")
 			(effects
 				(font
 					(size 1 1)
@@ -16675,6 +18378,34 @@
 				(justify mirror)
 			)
 		)
+		(property "HTL" "100128"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8120cdd2-12f7-443f-ac4a-bf82c5e81efb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0939baab-fa7f-44c1-8d46-0e1059f80efd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/30dc0e3c-e2a4-428e-8f96-16e2c5d667b9")
 		(sheetname "/")
@@ -16837,6 +18568,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "11e3edd5-0dad-40ff-a48b-be7dd19065ce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HTL" "102973"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4991c324-18be-467c-aeb1-409cd4e5b23b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "40d55f0c-4cb4-4aea-81da-3e226afd765e")
 			(effects
 				(font
 					(size 1 1)
@@ -17009,6 +18768,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "d626260d-0d3b-4e00-89dc-ce5432223083")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "HTL" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1cd4eb56-bf39-42c7-a21f-3794641b9728")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey" "2057-RS1-02-G-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e5f406dd-c72c-4707-8fcb-07a1c80a3d82")
 			(effects
 				(font
 					(size 1 1)
