@@ -19201,7 +19201,7 @@
 		(pts
 			(xy 127.258 76.1625) (xy 171.073 76.1625)
 		)
-		(height -2.54)
+		(height -5.08)
 		(format
 			(prefix "")
 			(suffix "")
@@ -19219,7 +19219,7 @@
 			(keep_text_aligned yes)
 		)
 		(gr_text "43.81"
-			(at 149.1655 72.4725 0)
+			(at 149.1655 69.9325 0)
 			(layer "Dwgs.User")
 			(uuid "aa622563-af9d-43a1-bd56-f48d79b3ffe7")
 			(effects
@@ -19320,14 +19320,14 @@
 		(style
 			(thickness 0.15)
 			(arrow_length 1.27)
-			(text_position_mode 0)
+			(text_position_mode 2)
 			(arrow_direction outward)
 			(extension_height 0.58642)
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
 		(gr_text "1.91"
-			(at 128.2105 73.7425 0)
+			(at 131.068 73.6225 0)
 			(layer "User.1")
 			(uuid "083ccc30-b08b-4648-aea3-df05d9450e91")
 			(effects
@@ -19500,14 +19500,14 @@
 		(style
 			(thickness 0.15)
 			(arrow_length 1.27)
-			(text_position_mode 0)
+			(text_position_mode 2)
 			(arrow_direction outward)
 			(extension_height 0.58642)
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
 		(gr_text "1.94"
-			(at 124.838 77.13125 90)
+			(at 125.988 73.6225 90)
 			(layer "User.1")
 			(uuid "8d9663a7-14d0-454b-bac9-eea4666b0c66")
 			(effects
@@ -19762,6 +19762,43 @@
 			(at 129.488 109.3025 0)
 			(layer "User.1")
 			(uuid "fdffc413-4a5d-44c2-aaa6-e95ad793d10a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "Dwgs.User")
+		(uuid "0cce20cb-7e64-45be-8946-cdc1bca3d793")
+		(pts
+			(xy 167.263 79.9725) (xy 127.258 79.9725)
+		)
+		(height -6.35)
+		(orientation 0)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 2)
+		)
+		(style
+			(thickness 0.15)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "40.01"
+			(at 147.2605 72.4725 0)
+			(layer "Dwgs.User")
+			(uuid "0cce20cb-7e64-45be-8946-cdc1bca3d793")
 			(effects
 				(font
 					(size 1 1)
